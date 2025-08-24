@@ -1,0 +1,33 @@
+{
+  "act": "I",
+  "title": "The Associate",
+  "year_range": "2005-2006",
+  "missions": [
+    {
+      "name": "Collections",
+      "desc": "Pick up envelopes from stores."
+    },
+    {
+      "name": "Shakedown",
+      "desc": "Intimidate a shop owner."
+    },
+    {
+      "name": "Sit-down",
+      "desc": "Meet with a Capo and make choices."
+    },
+    {
+      "name": "First Blood",
+      "desc": "Fight a rival gang in an alley."
+    }
+  ],
+  "cutscenes": [
+    "act1_intro.png",
+    "act1_sitdown.png",
+    "act1_firstblood.png"
+  ],
+  "interiors": [
+    "bar.png",
+    "alley.png",
+    "store.png"
+  ]
+}
